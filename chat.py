@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 print("🤖 InternBot: Hello! I am InternBot.")
 print("🤖 InternBot: Type 'bye', 'exit', or 'quit' to end the conversation.\n")
 
