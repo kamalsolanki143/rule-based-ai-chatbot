@@ -1,12 +1,9 @@
-# InternBot - Rule Based AI Chatbot
-
 print("🤖 InternBot: Hello! I am InternBot.")
 print("🤖 InternBot: Type 'bye', 'exit', or 'quit' to end the conversation.\n")
 
 while True:
     user_input = input("You: ").strip().lower()
 
-    # Exit Intent
     if user_input in [
         "bye", "exit", "quit",
         "alvida", "band karo",
@@ -18,7 +15,6 @@ while True:
             print("🤖 InternBot: Goodbye! Have a great day.")
         break
 
-    # Greeting Intent
     elif user_input in [
         "hello", "hi", "hey", "good morning", "good evening"
     ]:
@@ -29,7 +25,6 @@ while True:
     ]:
         print("🤖 InternBot: नमस्ते! मैं आपकी कैसे सहायता कर सकता हूँ?")
 
-    # Wellbeing Intent
     elif user_input in [
         "how are you", "how are you doing"
     ]:
@@ -41,7 +36,6 @@ while True:
     ]:
         print("🤖 InternBot: मैं बिल्कुल ठीक हूँ। धन्यवाद!")
 
-    # Name Intent
     elif user_input in [
         "your name", "who are you"
     ]:
@@ -53,7 +47,6 @@ while True:
     ]:
         print("🤖 InternBot: मेरा नाम InternBot है।")
 
-    # Help Intent
     elif user_input in [
         "help", "what can you do"
     ]:
@@ -65,7 +58,6 @@ while True:
     ]:
         print("🤖 InternBot: मैं सामान्य प्रश्नों के उत्तर दे सकता हूँ।")
 
-    # Thanks Intent
     elif user_input in [
         "thanks", "thank you"
     ]:
@@ -77,7 +69,6 @@ while True:
     ]:
         print("🤖 InternBot: आपका स्वागत है!")
 
-    # Project Intent
     elif user_input in [
         "what is this project",
         "project details"
@@ -90,7 +81,6 @@ while True:
     ]:
         print("🤖 InternBot: यह Python में बनाया गया एक bilingual rule-based AI chatbot है।")
 
-    # Fallback Response
     else:
         is_hindi = (
             any('\u0900' <= ch <= '\u097F' for ch in user_input)
